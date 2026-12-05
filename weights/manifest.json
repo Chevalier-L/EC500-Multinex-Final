@@ -1,0 +1,36 @@
+{
+  "format": "numpy-npz-state-dict",
+  "default": "arm4-s42-50k",
+  "models": {
+    "official-b0": {
+      "file": "official-b0.npz",
+      "architecture": "baseline",
+      "sha256": "8b2ed6af95284fca8792a63678519dc0bcf5f99d238ee686267862b0e5025b50",
+      "source_sha256": "40b2eff005f76ca3b1e90d68a8dadedddd2110eb3ffc68744625e927523c422c"
+    },
+    "arm1-s42-50k": {
+      "file": "arm1-s42-50k.npz",
+      "architecture": "baseline",
+      "sha256": "49057758c7fd66a80d469e7c7190dff50146bd7c877b3325309c573f01d9e510",
+      "source_sha256": "3a36e414867be65034b6612fe712f94d3f48aeac7d4cc7b2a9113249ddc9f661"
+    },
+    "arm4-s42-50k": {
+      "file": "arm4-s42-50k.npz",
+      "architecture": "cross-branch",
+      "sha256": "a9f8a26f75522698bb74e3be8f0775132d0f14e8bdccf7a7257f827ab179a795",
+      "source_sha256": "975823d728b3f57d6fd163fb0ee8d4ad78f1afd394f405f52e203bc1bd904723"
+    },
+    "arm1-s42-80k": {
+      "file": "arm1-s42-80k.npz",
+      "architecture": "baseline",
+      "sha256": "d177a003c8bbe8e988f38902515d3be671909ebba6414ab653d9efb612d68a57",
+      "source_sha256": "01c53656207d04bd01eed8fc214232097a25ff27d7bb4811a5b2438c5a9fc08d"
+    },
+    "arm4-s42-80k": {
+      "file": "arm4-s42-80k.npz",
+      "architecture": "cross-branch",
+      "sha256": "3ad0e9dc4162d2a6ad52088e425c3549de577259b0ff299d26c1272436975b6f",
+      "source_sha256": "35873ab1378d3370d1c2cfad0d4076072c32b90000f4ea8b9a4e355baf30f793"
+    }
+  }
+}
