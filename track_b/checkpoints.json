@@ -1,0 +1,17 @@
+{
+  "distributed_checkpoints": [],
+  "experiment_inputs": [
+    {
+      "name": "Multinex-30.7K",
+      "role": "Frozen baseline and distillation initialization",
+      "source_job": "9134254",
+      "sha256": "3b198bd1be5315e62f39f027074bb30b671677a6eabea050ba72dad12e50aecb"
+    },
+    {
+      "name": "CIDNet LOLv1 w_perc",
+      "role": "Teacher used to produce cached predictions",
+      "upstream": "https://github.com/Fediory/HVI-CIDNet",
+      "sha256": "9206385b514014b60bf9396151a011cabf68abb380c2ad87ffde3d53e8227926"
+    }
+  ]
+}
