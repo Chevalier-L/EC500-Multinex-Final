@@ -1,0 +1,9 @@
+job,split,method,psnr_db,ssim,lpips_alex,f2_log_texture_mae,f3_log_texture_mae
+9185996,Grouped-Val120,Multinex-30.7K,20.140830,0.797418,0.228982,0.048481,0.052142
+9151080,Grouped-Val120,CIDNet-direct,21.112782,0.643600,0.400842,0.060751,0.057012
+9185996,Grouped-Val120,Global-exposure-calibration,20.164469,0.798724,0.228596,0.048228,0.050712
+9185996,Grouped-Val120,CIDNet-25-percent-output-blend,20.716248,0.799424,0.227925,0.048153,0.051381
+9186120,Grouped-Val120,Pilot-initial,20.139834,0.797408,0.228962,0.048478,0.052146
+9186120,Grouped-Val120,Shared-only-continuation,19.994630,0.796063,0.227425,0.048376,0.051810
+9186120,Grouped-Val120,Reference-luminance-continuation,19.986545,0.795772,0.227415,0.048401,0.051788
+9186120,Grouped-Val120,CIDNet-luminance-continuation,19.977109,0.795456,0.227426,0.048460,0.051899

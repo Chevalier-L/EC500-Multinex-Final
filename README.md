@@ -65,7 +65,7 @@ The original matched 50K Track A pair reduced Test100 LPIPS by **0.003075** (sce
 
 ## Track B
 
-[track_b/](track_b/README.md) is reserved for the teammate's independently documented code, weights, and validation examples. When ready, Track B can be merged as a separate addition to this course repository.
+[Track B](track_b/README.md) documents the selective distillation experiments, their aggregate results, and a CPU smoke test for the CIDNet luminance blend.
 
 ## License and citation
 
